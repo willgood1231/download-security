@@ -1,0 +1,16 @@
+# Environment & Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+
+# Quarantine contents (never commit untrusted downloaded files)
+quarantine/*
+!quarantine/.gitkeep
